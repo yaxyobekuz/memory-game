@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xotira O'yini</title>
+    <!-- Google Fonts -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+    />
+    <!-- Stylesheet -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./src/styles/buttons.css" />
+    <link rel="stylesheet" href="/src/styles/index.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="wrapper hide">
+        <!-- Top -->
+        <div class="stats-container">
+          <div id="moves-count"></div>
+          <div id="time"></div>
+        </div>
+
+        <!-- Main -->
+        <div class="game-container"></div>
+
+        <!-- Bottom -->
+        <div class="game-bottom-container">
+          <button id="stop" class="stop-button hide">
+            <div><span>O'yinni to'xtatish</span></div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="controls-container">
+        <p id="result"></p>
+
+        <button id="start" class=" ">
+          <div><span>O'yinni boshlash</span></div>
+        </button>
+      </div>
+    </div>
+
+    <!-- Skript -->
+    <script src="./src/scripts/index.js"></script>
+  </body>
+</html>
